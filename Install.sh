@@ -5,6 +5,6 @@ sudo cp unpack.sh "/home/$USER"
 
 echo "Thanks For Installing Unpack!"
  
-echo "/home/$USER/unpack.sh" > "/home/$USER/.bashrc"
+echo "alias unpack='/home/$USER/unpack.sh'" > "/home/$USER/.bashrc"
 echo "To Use Unpack Type 'unpack' In The Terminal And Input your Package."
 echo "Reboot your terminal to make it work!"
